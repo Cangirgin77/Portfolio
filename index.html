@@ -4,18 +4,30 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Can Girgin | Mechanical Engineer</title>
-<meta name="description" content="Can Girgin is a mechanical engineer from İzmir with experience in mechanical maintenance, production and energy systems design.">
+<meta name="description" content="Can Girgin is a mechanical engineer from İzmir with experience in mechanical maintenance, production, energy systems and sports club management.">
+<link rel="canonical" href="https://cangirgin77.github.io/Portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://cangirgin77.github.io/Portfolio/">
 <meta property="og:title" content="Can Girgin | Mechanical Engineer">
 <meta property="og:description" content="Experience, projects and contact details.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2312263f'/%3E%3Cpath d='M7 0v32' stroke='%232bb3ab' stroke-width='5'/%3E%3Cpath d='M16 0v32' stroke='%23f5923a' stroke-width='5'/%3E%3Cpath d='M25 0v32' stroke='%23e8f0f2' stroke-width='5'/%3E%3C/svg%3E">
+<meta property="og:image" content="https://cangirgin77.github.io/Portfolio/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2bb3ab">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Can Girgin","jobTitle":"Mechanical Engineer","url":"https://cangirgin77.github.io/Portfolio/","email":"mailto:cangirgin@gmail.com","alumniOf":"Yaşar University","address":{"@type":"PostalAddress","addressLocality":"İzmir","addressCountry":"TR"},"sameAs":["https://www.linkedin.com/in/can-girgin-01a2b61b1/","https://github.com/Cangirgin77"]}
+</script>
 <style>
 /* ---------- Colours: change these to recolour the whole site ---------- */
 :root {
   --navy: #12263f;
+  --navy-2: #1d3757;
   --turquoise: #2bb3ab;
   --orange: #f5923a;
   --pale: #e8f0f2;
   --pipe: 22px;
+  --edge: max(24px, (100% - 1320px) / 2);   /* space at the left and right of the page */
 }
 
 @font-face {
@@ -29,308 +41,451 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body {
-  margin: 0; background: var(--navy); color: var(--navy);
-  font: 400 1.0625rem/1.6 Archivo, "Segoe UI", Arial, sans-serif;
-}
-h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
-h1, h2 { font-stretch: 122%; font-weight: 800; letter-spacing: -.02em; line-height: 1; }
-h2 { font-size: clamp(2rem, 1.3rem + 2.8vw, 3.5rem); margin-bottom: 3rem; }
-h3 { font-size: 1.375rem; font-weight: 700; line-height: 1.25; }
+html { scroll-behavior: smooth; scroll-padding-top: 72px; }
+body { margin: 0; background: var(--pale); color: var(--navy); font: 400 1.0625rem/1.6 Archivo, "Segoe UI", Arial, sans-serif; }
+h1, h2, h3, p, ul, dl, dd, figure { margin: 0; padding: 0; }
+h1, h2 { font-stretch: 122%; font-weight: 800; letter-spacing: -.025em; line-height: 1.02; text-wrap: balance; }
+h2 { font-size: clamp(2.1rem, 1.2rem + 3.6vw, 4.25rem); }
+h3 { font-size: 1.5rem; font-weight: 700; line-height: 1.2; letter-spacing: -.01em; }
 a { color: inherit; text-underline-offset: .2em; }
-img { display: block; width: 100%; height: auto; }
+button { font: inherit; color: inherit; cursor: pointer; }
+img, svg { display: block; }
 :focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
 
-.wrap { position: relative; width: min(1160px, 100% - 3rem); margin-inline: auto; }
-section > .wrap { padding-block: 6rem; }
-section .content { margin-right: 170px; }
-
-/* ---------- Top of the page ---------- */
-.hero { color: var(--pale); }
-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 2rem; padding-top: 1.75rem; }
-nav a { text-decoration: none; font-weight: 600; padding-block: .35rem; }
-nav a:hover { text-decoration: underline; }
-.lang { display: flex; margin-left: auto; border: 2px solid var(--pale); border-radius: 6px; overflow: hidden; }
-.lang button { font: inherit; font-weight: 700; padding: .3rem .9rem; border: 0; background: none; color: inherit; cursor: pointer; }
-.lang button[aria-pressed="true"] { background: var(--pale); color: var(--navy); }
+/* ---------- Header ---------- */
+.top { position: sticky; top: 0; z-index: 10; background: var(--pale); }
+.top-in { display: flex; align-items: center; gap: 2rem; height: 68px; padding-inline: var(--edge); }
+.logo svg { width: 42px; height: 42px; }
+nav { display: flex; gap: 1.75rem; }
+nav a { text-decoration: none; font-weight: 600; padding-block: .4rem; border-bottom: 3px solid transparent; }
+nav a:hover, nav a[aria-current] { border-color: currentColor; }
+.lang { display: flex; margin-left: auto; border: 2px solid var(--navy); border-radius: 6px; overflow: hidden; }
+.lang button { font-weight: 700; padding: .25rem .8rem; border: 0; background: none; }
+.lang button[aria-pressed="true"] { background: var(--navy); color: var(--pale); }
 .lang button:focus-visible { outline-offset: -5px; }
-.hero-grid { display: grid; grid-template-columns: 1fr 460px; gap: 3rem; padding-top: 3.5rem; }
-.intro { padding-top: 2.5rem; }
-h1 { font-size: clamp(3.25rem, 1.2rem + 8vw, 7rem); line-height: .9; }
-.lead { font-size: 1.375rem; line-height: 1.45; max-width: 27em; margin-top: 2rem; }
-.now { margin-top: 1rem; max-width: 34em; }
-.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.25rem; }
-.button {
-  padding: .8rem 1.35rem; border: 2px solid var(--pale); border-radius: 6px;
-  font-weight: 700; text-decoration: none;
-}
-.button.main { background: var(--pale); color: var(--navy); }
-.button:hover { background: var(--turquoise); border-color: var(--turquoise); color: var(--navy); }
-.photo { width: 300px; border: 10px solid var(--pale); border-radius: 26px; overflow: hidden; }
-.pipes { display: block; width: 460px; height: 190px; }
-.pipes path { fill: none; stroke-width: 22; stroke-dasharray: 1; animation: fill 1.4s ease-out both; }
-@keyframes fill { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 
-/* ---------- Pipes that run on to the section they feed ---------- */
+/* ---------- Hero ---------- */
+.hero { position: relative; overflow: hidden; background: var(--turquoise); height: clamp(660px, 100svh - 68px, 860px); padding-inline: var(--edge); }
+.hero-grid { position: relative; z-index: 2; display: grid; grid-template-columns: auto auto 1fr; height: 100%; }
+h1 { display: contents; }
+.word { font-size: clamp(5.5rem, 9.6vw, 9.25rem); line-height: 1; grid-row: 1; padding-top: 11vh; }
+.word.first { grid-column: 1; }
+.word.last { grid-column: 3; }
+.portrait { grid-column: 2; grid-row: 1 / 3; align-self: end; height: min(94%, 730px); width: auto; margin-inline: -4.2vw -3.2vw; position: relative; z-index: 1; }
+.hero-grid { grid-template-rows: auto 1fr; }
+.left, .right { grid-row: 2; padding-top: 1.75rem; }
+.left { grid-column: 1; width: 0; min-width: 100%; font-size: 1.1875rem; line-height: 1.45; font-weight: 500; }
+.right { grid-column: 3; max-width: 25rem; padding-left: .5rem; font-weight: 500; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+.button { display: inline-block; padding: .75rem 1.3rem; border: 2px solid var(--navy); border-radius: 6px; background: none; font-weight: 700; text-decoration: none; }
+.button.main { background: var(--navy); color: var(--pale); }
+.button:hover { background: var(--pale); border-color: var(--pale); color: var(--navy); }
+
+/* Pipes: they start behind the portrait and run down the page to the section they feed */
+.bend { position: absolute; left: -30px; bottom: 0; border: solid; border-width: var(--pipe) var(--pipe) 0 0; animation: fill 1.6s cubic-bezier(.4, 0, .2, 1) both; }
+.bend.o { right: var(--edge); height: 214px; border-top-right-radius: 122px; color: var(--orange); }
+.bend.n { right: calc(var(--edge) + 40px); height: 174px; border-top-right-radius: 82px; color: var(--navy); animation-delay: .12s; }
+.bend.p { right: calc(var(--edge) + 80px); height: 134px; border-top-right-radius: 42px; color: var(--pale); animation-delay: .24s; }
+@keyframes fill { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
 .run { position: absolute; top: 0; bottom: 0; width: var(--pipe); }
-.run.to-projects { right: 49px; background: var(--orange); }
-.run.to-skills { right: 9px; background: var(--pale); }
+.run.o { right: var(--edge); color: var(--orange); }
+.run.n { right: calc(var(--edge) + 40px); color: var(--navy); }
+.run::before, .run::after { content: ""; position: absolute; inset: 0; background: currentColor; }
+.run::before { opacity: .2; }
+.run::after { transform: scaleY(var(--fill, 1)); transform-origin: top; }
 
-/* ---------- Experience ---------- */
-#experience { background: var(--turquoise); }
-.job { display: grid; grid-template-columns: 205px 1fr; gap: 0 1.5rem; padding-block: 2rem; border-top: 2px solid var(--navy); }
-.job:last-child { padding-bottom: 0; }
-.when { font-weight: 600; }
-.place { font-weight: 600; margin-bottom: .75rem; }
-.job p, .job li { max-width: 62ch; }
-.job ul { padding-left: 1.1em; }
-.job li + li { margin-top: .35rem; }
+/* ---------- Sections ---------- */
+.band { position: relative; padding: 7.5rem var(--edge); }
+.band .in { margin-right: 170px; }
 
-/* ---------- Projects ---------- */
-#projects { background: var(--orange); }
-.projects { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3.5rem 2.5rem; align-items: start; }
-.col { display: grid; gap: 3.5rem; }
-.project img { border-radius: 6px; margin-bottom: 1.25rem; }
-.project p { margin-top: .5rem; max-width: 55ch; }
+/* Career */
+.jobs { margin-top: 4rem; border-bottom: 2px solid var(--navy); }
+.job { border-top: 2px solid var(--navy); }
+.job summary { display: grid; grid-template-columns: 215px 1fr auto; gap: 0 1.5rem; align-items: baseline; padding-block: 1.6rem; cursor: pointer; list-style: none; }
+.job summary::-webkit-details-marker { display: none; }
+.job summary:hover h3 { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: .18em; }
+.job h3 { font-size: clamp(1.3rem, 1rem + 1.1vw, 1.9rem); }
+.when, .place { font-weight: 600; }
+.place { grid-column: 2; margin-top: .3rem; }
+.sign { position: relative; width: 22px; height: 22px; align-self: center; }
+.sign::before, .sign::after { content: ""; position: absolute; left: 0; right: 0; top: 9px; height: 4px; background: var(--navy); }
+.sign::after { transform: rotate(90deg); transition: transform .2s; }
+.job[open] .sign::after { transform: none; }
+.job .more { padding: 0 3rem 2rem calc(215px + 1.5rem); }
+.more p, .more li { max-width: 62ch; }
+.more ul { padding-left: 1.1em; }
+.more li + li { margin-top: .35rem; }
 
-/* ---------- Skills and education ---------- */
-#skills { background: var(--pale); }
-#skills .content { margin-right: 0; }
-.split { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem 5rem; }
-#skills h2 { margin-bottom: 2rem; }
-.skills > div { padding-block: 1.1rem; border-top: 2px solid var(--navy); }
-.skills dt { font-weight: 700; }
-.school { padding-block: 1.1rem; border-top: 2px solid var(--navy); }
+/* Geothermal plant */
+.plant { background: var(--navy); color: var(--pale); }
+.plant-top h2 { max-width: 13em; }
+.plant-top p { max-width: 58ch; margin-top: 1.75rem; }
+.pick { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 3.5rem; }
+.pick button { padding: .5rem 1.1rem; border: 2px solid var(--c, var(--pale)); border-radius: 6px; background: none; font-weight: 700; }
+.pick button[aria-pressed="true"] { background: var(--c, var(--pale)); color: var(--navy); }
+.explain { margin-top: 1.25rem; font-size: 1.1875rem; min-height: 3.2em; max-width: 60ch; }
+.scheme { width: 100%; height: auto; margin-top: 1rem; overflow: visible; }
+.scheme .tall { display: none; }
+.pipe { fill: none; stroke-width: 18; stroke-linejoin: round; transition: opacity .3s; }
+.heat { stroke: #93a6ba; } .elec { stroke: var(--orange); } .h2 { stroke: #fff; } .water { stroke: var(--turquoise); }
+.flow { fill: none; stroke: var(--navy); stroke-width: 4; stroke-dasharray: 10 22; opacity: 0; }
+.node { fill: var(--navy-2); stroke: var(--pale); stroke-width: 2.5; transition: opacity .3s; }
+.scheme foreignObject div { height: 100%; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 19px; font-weight: 600; line-height: 1.2; padding: 0 10px; transition: opacity .3s; }
+.scheme foreignObject.out div { justify-content: flex-start; font-size: 23px; font-weight: 700; padding: 0; }
+.scheme foreignObject.out.mid div { justify-content: center; font-size: 17px; }
+.scheme[data-show="elec"] [data-for]:not([data-for~="elec"]),
+.scheme[data-show="h2"] [data-for]:not([data-for~="h2"]),
+.scheme[data-show="water"] [data-for]:not([data-for~="water"]) { opacity: .16; }
+.scheme[data-show="elec"] .flow[data-for~="elec"],
+.scheme[data-show="h2"] .flow[data-for~="h2"],
+.scheme[data-show="water"] .flow[data-for~="water"] { opacity: 1; animation: flow 1s linear infinite; }
+.scheme .flow[data-for] { opacity: 0; }
+@keyframes flow { to { stroke-dashoffset: -32; } }
 
-/* ---------- Contact ---------- */
-#contact { color: var(--pale); }
-#contact h2 { margin-bottom: 1.5rem; }
-.mail { display: inline-block; font-size: clamp(1.35rem, .8rem + 2.6vw, 2.5rem); font-weight: 700; margin-block: 1.25rem 1.5rem; color: var(--turquoise); }
-.links { display: flex; flex-wrap: wrap; gap: .5rem 2rem; font-weight: 600; }
+/* Projects */
+.work { background: var(--turquoise); }
+.lead-project { display: grid; grid-template-columns: 1.35fr 1fr; gap: 3rem; align-items: center; margin-top: 4rem; }
+.pair { display: grid; grid-template-columns: 1fr 1.35fr; gap: 3rem; align-items: start; margin-top: 5rem; }
+.work img { width: 100%; height: auto; border-radius: 6px; filter: grayscale(1) contrast(1.05); transition: filter .4s; }
+.work figure:hover img { filter: none; }
+.work h3 { font-size: clamp(1.5rem, 1.1rem + 1.3vw, 2.1rem); }
+.work p { margin-top: .75rem; max-width: 52ch; }
+.role { font-weight: 700; }
+.pair h3 { margin-top: 1.5rem; }
+.mini { width: 100%; height: auto; background: var(--navy); color: var(--pale); border-radius: 6px; }
 
-@media (max-width: 1080px) {
-  .hero-grid { grid-template-columns: 1fr 300px; gap: 2rem; }
-  .pipes { width: 300px; }
-  .pipes .bend, .run { display: none; }
-  .pipes .drop { display: inline; }
-  section .content { margin-right: 0; }
+/* Skills */
+.facts { display: grid; grid-template-columns: 1.25fr 1fr; gap: 4rem 5rem; }
+.facts h2 { font-size: clamp(1.9rem, 1.2rem + 2.2vw, 3rem); margin-bottom: 2rem; }
+.facts dl > div, .school { padding-block: 1.1rem; border-top: 2px solid var(--navy); }
+.facts dt { font-weight: 700; }
+.school h3 { font-size: 1.25rem; }
+
+/* Contact */
+.contact { background: var(--orange); }
+.mail { display: block; width: fit-content; margin-top: 2.5rem; font-size: clamp(1.45rem, .5rem + 4.6vw, 4.25rem); font-weight: 800; font-stretch: 112%; letter-spacing: -.02em; line-height: 1.1; text-decoration-thickness: .06em; }
+.links { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.5rem; }
+
+@media (max-width: 1099px) {
+  .run { display: none; }
+  .band { padding-block: 5rem; }
+  .band .in { margin-right: 0; }
+  .hero { height: auto; padding-top: 2.5rem; }
+  .hero-grid { grid-template-columns: 1fr 1fr; grid-template-rows: none; height: auto; }
+  .word { padding: 0; font-size: clamp(3.4rem, 15.2vw, 9rem); }
+  h1 { display: block; grid-column: 1 / 3; font-size: clamp(3.1rem, 14.4vw, 9rem); }
+  .word { display: inline; font-size: inherit; }
+  .left, .right { grid-row: auto; width: auto; min-width: 0; padding: 1.25rem 0 0; }
+  .left { grid-column: 1; padding-right: 2rem; }
+  .right { grid-column: 2; }
+  .portrait { grid-column: 1 / 3; grid-row: auto; order: 1; justify-self: center; height: auto; width: min(94%, 500px); margin: 2rem 0 0; }
+  .bend { right: -30px !important; border-right: 0; border-radius: 0 !important; }
 }
-@media (min-width: 1081px) { .pipes .drop { display: none; } }
-@media (max-width: 760px) {
-  .wrap { width: calc(100% - 2.5rem); }
-  section > .wrap { padding-block: 4rem; }
-  h2 { margin-bottom: 2rem; }
-  .hero-grid, .projects, .split { grid-template-columns: 1fr; }
-  .hero-grid { padding-top: 1.5rem; }
-  .intro { padding-top: 1rem; }
-  .lead { font-size: 1.2rem; margin-top: 1.5rem; }
-  .photo { width: 240px; }
-  .pipes { height: 90px; }
-  nav { gap: .5rem 1.25rem; }
-  .lang { order: -1; margin: 0 calc(100% - 13rem) .5rem 0; }
-  .job { grid-template-columns: 1fr; gap: .35rem; }
+@media (max-width: 720px) {
+  .top-in { gap: 1rem; }
+  nav { position: absolute; left: 0; right: 0; top: 68px; padding: .1rem var(--edge) .5rem; justify-content: space-between; gap: .5rem; background: var(--pale); font-size: 1rem; }
+  .top { position: relative; margin-bottom: 44px; }
+  .hero { padding-top: 2rem; }
+  .left, .right { grid-column: 1 / 3; padding-right: 0; }
+  .bend.o { height: 164px; } .bend.n { height: 124px; } .bend.p { height: 84px; }
+  .jobs { margin-top: 2.5rem; }
+  .job summary { grid-template-columns: 1fr auto; gap: .2rem 1rem; }
+  .when, .place { grid-column: 1; margin: 0; }
+  .sign { grid-column: 2; grid-row: 1 / 4; }
+  .job .more { padding: 0 0 1.75rem; }
+  .lead-project, .pair, .facts { grid-template-columns: 1fr; gap: 1.5rem; }
+  .pair, .facts { gap: 3.5rem; }
+  .lead-project { margin-top: 2.5rem; } .pair { margin-top: 3.5rem; }
+  .pick { margin-top: 2.25rem; }
+  .explain { min-height: 6.4em; }
+  .scheme .wide { display: none; } .scheme .tall { display: block; }
+  .scheme { max-width: 420px; margin-inline: auto; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .pipes path { animation: none; }
+  .bend, .flow { animation: none !important; }
 }
 </style>
 </head>
 <body>
 
-<header class="hero">
-  <div class="wrap">
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="#top" aria-label="Can Girgin">
+      <svg viewBox="0 0 64 64" aria-hidden="true" fill="none" stroke-width="7">
+        <path stroke="#f5923a" d="M54 12.500A29 29 0 1 0 54 51.500"/>
+        <path stroke="#2bb3ab" d="M46.500 19A19.500 19.500 0 1 0 46.500 45"/>
+        <path stroke="#12263f" d="M39 25.500A9.800 9.800 0 1 0 41.500 35H32"/>
+      </svg>
+    </a>
     <nav aria-label="Main">
       <a href="#experience" data-tr="Deneyim">Experience</a>
       <a href="#projects" data-tr="Projeler">Projects</a>
       <a href="#skills" data-tr="Yetenekler">Skills</a>
       <a href="#contact" data-tr="İletişim">Contact</a>
-      <div class="lang" role="group" aria-label="Language / Dil">
-        <button type="button" data-lang="tr" lang="tr" aria-pressed="false">Türkçe</button>
-        <button type="button" data-lang="en" lang="en" aria-pressed="true">English</button>
-      </div>
     </nav>
-    <div class="hero-grid">
-      <div class="intro">
-        <h1>Can Girgin</h1>
-        <p class="lead" data-tr="İzmirli makine mühendisiyim. Türk Tuborg’da bir yıl boyunca dolum hatlarının bakımında çalıştım. Projelerim enerji ve otonom sistemler üzerine.">Mechanical engineer from İzmir. I spent a year keeping the filling lines running at Türk Tuborg. My projects cover energy and autonomous systems.</p>
-        <p class="now" data-tr="Şu an TED İzmir Koleji’nde spor kulübü yöneticisiyim.">I am currently a sports club manager at TED İzmir Koleji.</p>
-        <div class="actions">
-          <a class="button main" href="Can_Girgin_CV_EN.pdf" data-tr-href="Can_Girgin_CV.pdf" data-tr="CV’mi indir (PDF)" download>Download CV (PDF)</a>
-          <a class="button" href="#contact" data-tr="Bana ulaş">Contact me</a>
-        </div>
-      </div>
-      <div>
-        <img class="photo" src="photo.jpg" width="678" height="848" alt="Portrait of Can Girgin" data-tr-alt="Can Girgin’in portre fotoğrafı">
-        <svg class="pipes" viewBox="0 0 460 190" preserveAspectRatio="xMinYMin slice" aria-hidden="true">
-          <g class="bend">
-            <path pathLength="1" stroke="#2bb3ab" d="M110 0V90Q110 130 150 130H320Q360 130 360 170V190"/>
-            <path pathLength="1" stroke="#f5923a" d="M150 0V50Q150 90 190 90H360Q400 90 400 130V190"/>
-            <path pathLength="1" stroke="#e8f0f2" d="M190 0V20Q190 50 220 50H400Q440 50 440 90V190"/>
-          </g>
-          <g class="drop">
-            <path pathLength="1" stroke="#2bb3ab" d="M80 0V190"/>
-            <path pathLength="1" stroke="#f5923a" d="M120 0V190"/>
-            <path pathLength="1" stroke="#e8f0f2" d="M160 0V190"/>
-          </g>
-        </svg>
-      </div>
+    <div class="lang" role="group" aria-label="Language / Dil">
+      <button type="button" data-lang="tr" lang="tr" aria-pressed="false" aria-label="Türkçe">TR</button>
+      <button type="button" data-lang="en" lang="en" aria-pressed="true" aria-label="English">EN</button>
     </div>
   </div>
 </header>
 
-<main>
-<section id="experience">
-  <div class="wrap">
-    <span class="run to-projects"></span><span class="run to-skills"></span>
-    <div class="content">
-      <h2 data-tr="Deneyim">Experience</h2>
+<main id="top">
+<section class="hero">
+  <span class="bend o"></span><span class="bend n"></span><span class="bend p"></span>
+  <div class="hero-grid">
+    <h1><span class="word first">Can</span> <span class="word last">Girgin</span></h1>
+    <p class="left" data-tr="İzmirli makine mühendisiyim. Bakım, üretim ve enerji sistemlerinde çalıştım.">Mechanical engineer from İzmir. I have worked in maintenance, production and energy systems.</p>
+    <img class="portrait" src="portrait.webp" width="678" height="850" alt="Portrait of Can Girgin" data-tr-alt="Can Girgin’in portre fotoğrafı">
+    <div class="right">
+      <p data-tr="Şu an TED İzmir Koleji’nde spor kulübü yöneticisiyim.">I am currently a sports club manager at TED İzmir Koleji.</p>
+      <div class="actions">
+        <a class="button main" href="Can_Girgin_CV_EN.pdf" data-tr-href="Can_Girgin_CV.pdf" data-tr="CV’mi indir (PDF)" download>Download CV (PDF)</a>
+        <a class="button" href="#contact" data-tr="Bana ulaş">Contact me</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-      <article class="job">
-        <p class="when" data-tr="Kasım 2026 – günümüz">Nov 2026 – present</p>
-        <div>
+<section class="band" id="experience">
+  <span class="run n"></span><span class="run o"></span>
+  <div class="in">
+    <h2 data-tr="Önce üretim hatlarını çalışır tuttum, şimdi takımları yönetiyorum.">First I kept production lines running. Now I run teams.</h2>
+    <div class="jobs">
+      <details class="job" open>
+        <summary>
+          <span class="when" data-tr="Kasım 2026 – günümüz">Nov 2026 – present</span>
           <h3 data-tr="Spor Kulübü Yöneticisi">Sports Club Manager</h3>
-          <p class="place">TED İzmir Koleji, İzmir</p>
-          <p data-tr="Kulübün altyapı takımlarının idari ve operasyonel işlerini yürütüyorum. Sporcu lisans ve tescil işlemlerini, maç günü organizasyonunu ve antrenör, sporcu ve veliler arasındaki günlük koordinasyonu takip ediyorum.">I run administration and operations for the club's youth teams. That covers athlete licensing and registration, match day organisation, and daily coordination between coaches, athletes and parents.</p>
-        </div>
-      </article>
-
-      <article class="job">
-        <p class="when" data-tr="Kasım 2025 – Ekim 2026">Nov 2025 – Oct 2026</p>
-        <div>
+          <span class="sign"></span>
+          <span class="place">TED İzmir Koleji, İzmir</span>
+        </summary>
+        <div class="more"><p data-tr="Kulübün altyapı takımlarının idari ve operasyonel işlerini yürütüyorum. Sporcu lisans ve tescil işlemlerini, maç günü organizasyonunu ve antrenör, sporcu ve veliler arasındaki günlük koordinasyonu takip ediyorum.">I run administration and operations for the club's youth teams. That covers athlete licensing and registration, match day organisation, and daily coordination between coaches, athletes and parents.</p></div>
+      </details>
+      <details class="job" open>
+        <summary>
+          <span class="when" data-tr="Kasım 2025 – Ekim 2026">Nov 2025 – Oct 2026</span>
           <h3 data-tr="Mekanik Bakım Mühendisliği, Proje Ekibi Üyesi">Mechanical Maintenance Engineering, Project Team Member</h3>
-          <p class="place">Türk Tuborg, Bornova, İzmir</p>
-          <ul>
-            <li data-tr="Dolum hatlarındaki mekanik arızaların kök neden analizini yaptım, hatların kesintisiz çalışması için yapılan iyileştirmelere katkı sağladım.">Carried out root cause analysis of mechanical failures on the filling lines and contributed to improvements that kept them running.</li>
-            <li data-tr="Kritik ekipmanların değişim ve bakımında sahada bizzat çalıştım.">Took part hands-on in replacing and maintaining critical equipment.</li>
-            <li data-tr="SAP GUI üzerinden yedek parça ve irsaliye takibini yaptım, periyodik bakımları planladım.">Tracked spare parts and delivery notes in SAP GUI and planned periodic maintenance.</li>
-            <li data-tr="Hatların durumunu ve anlık arıza verilerini Power BI’dan izleyerek bakım performansını analiz ettim.">Followed line status and live fault data in Power BI to analyse maintenance performance.</li>
-            <li data-tr="Türkçe ve İngilizce teknik raporlar hazırladım.">Wrote technical reports in Turkish and English.</li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="job">
-        <p class="when" data-tr="Ağustos 2025">Aug 2025</p>
-        <div>
+          <span class="sign"></span>
+          <span class="place">Türk Tuborg, Bornova, İzmir</span>
+        </summary>
+        <div class="more"><ul>
+          <li data-tr="Dolum hatlarındaki mekanik arızaların kök neden analizini yaptım, hatların kesintisiz çalışması için yapılan iyileştirmelere katkı sağladım.">Carried out root cause analysis of mechanical failures on the filling lines and contributed to improvements that kept them running.</li>
+          <li data-tr="Kritik ekipmanların değişim ve bakımında sahada bizzat çalıştım.">Took part hands-on in replacing and maintaining critical equipment.</li>
+          <li data-tr="SAP GUI üzerinden yedek parça ve irsaliye takibini yaptım, periyodik bakımları planladım.">Tracked spare parts and delivery notes in SAP GUI and planned periodic maintenance.</li>
+          <li data-tr="Hatların durumunu ve anlık arıza verilerini Power BI’dan izleyerek bakım performansını analiz ettim.">Followed line status and live fault data in Power BI to analyse maintenance performance.</li>
+          <li data-tr="Türkçe ve İngilizce teknik raporlar hazırladım.">Wrote technical reports in Turkish and English.</li>
+        </ul></div>
+      </details>
+      <details class="job">
+        <summary>
+          <span class="when" data-tr="Ağustos 2025">Aug 2025</span>
           <h3 data-tr="Mekanik Bakım Mühendisliği Stajyeri">Mechanical Maintenance Engineering Intern</h3>
-          <p class="place">Türk Tuborg, İzmir</p>
-          <p data-tr="Mekanik bakım departmanında 20 günlük gönüllü staj.">A 20-day voluntary internship in the mechanical maintenance department.</p>
-        </div>
-      </article>
-
-      <article class="job">
-        <p class="when" data-tr="Ağustos – Eylül 2024">Aug – Sep 2024</p>
-        <div>
+          <span class="sign"></span>
+          <span class="place">Türk Tuborg, İzmir</span>
+        </summary>
+        <div class="more"><p data-tr="Mekanik bakım departmanında 20 günlük gönüllü staj.">A 20-day voluntary internship in the mechanical maintenance department.</p></div>
+      </details>
+      <details class="job">
+        <summary>
+          <span class="when" data-tr="Ağustos – Eylül 2024">Aug – Sep 2024</span>
           <h3 data-tr="Üretim Mühendisliği Stajyeri">Production Engineering Intern</h3>
-          <p class="place">Maxion Wheels, Manisa</p>
-          <p data-tr="Jant üretiminde çalıştım. CNC tezgâhları, kalite kontrol ve SAP ile stok takibinde uygulamalı deneyim kazandım, yalın üretimi sahada öğrendim.">Worked in wheel manufacturing, with hands-on time on CNC machines, quality control and SAP-based inventory tracking. Learned lean manufacturing on the shop floor.</p>
-        </div>
+          <span class="sign"></span>
+          <span class="place">Maxion Wheels, Manisa</span>
+        </summary>
+        <div class="more"><p data-tr="Jant üretiminde çalıştım. CNC tezgâhları, kalite kontrol ve SAP ile stok takibinde uygulamalı deneyim kazandım, yalın üretimi sahada öğrendim.">Worked in wheel manufacturing, with hands-on time on CNC machines, quality control and SAP-based inventory tracking. Learned lean manufacturing on the shop floor.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="band plant" id="projects">
+  <span class="run o"></span>
+  <div class="in">
+    <div class="plant-top">
+      <h2 data-tr="Tek jeotermal kaynak, üç ürün">One geothermal source, three products</h2>
+      <p data-tr="Bitirme projem: aynı anda elektrik, hidrojen ve tatlı su üreten bir jeotermal santral. Teknik modellemenin yanında NPV ve tekno-ekonomik fizibilite hesaplarını da kapsıyor.">My senior design project: a geothermal plant that makes electricity, hydrogen and fresh water at the same time. It covers the technical model as well as NPV and techno-economic feasibility.</p>
+    </div>
+    <div class="pick" role="group" aria-label="Plant diagram / Santral şeması">
+      <button type="button" data-pick="all" aria-pressed="true" data-tr="Tümü">Whole plant</button>
+      <button type="button" data-pick="elec" aria-pressed="false" style="--c:var(--orange)" data-tr="Elektrik">Electricity</button>
+      <button type="button" data-pick="h2" aria-pressed="false" style="--c:#fff" data-tr="Hidrojen">Hydrogen</button>
+      <button type="button" data-pick="water" aria-pressed="false" style="--c:var(--turquoise)" data-tr="Tatlı su">Fresh water</button>
+    </div>
+    <div class="explain" aria-live="polite">
+      <p data-text="all" data-tr="Yer altından gelen ısı hem güç çevrimini hem de tuzdan arındırma ünitesini besler. İzlemek istediğin ürünü seç.">Heat from underground feeds both the power cycle and the desalination unit. Pick a product to follow it.</p>
+      <p data-text="elec" hidden data-tr="Jeotermal ısı Rankine çevrimini çalıştırır, çevrim de elektrik üretir.">Geothermal heat drives the Rankine cycle, and the cycle generates electricity.</p>
+      <p data-text="h2" hidden data-tr="Elektriğin bir kısmı PEM elektrolizöre gider ve suyu ayrıştırarak hidrojen üretir.">Part of the electricity goes to the PEM electrolyzer, which splits water to make hydrogen.</p>
+      <p data-text="water" hidden data-tr="Isı, çok kademeli tuzdan arındırma ünitesinde tuzlu suyu tatlı suya çevirir.">In the multistage desalination unit, heat turns salt water into fresh water.</p>
+    </div>
+    <div class="scheme" data-show="all" role="img" aria-label="Simplified diagram of the plant">
+      <svg class="wide" viewBox="0 0 1130 440">
+        <g>
+          <path class="pipe heat" data-for="elec h2" d="M200 190H235Q265 190 265 160V110Q265 80 295 80H330"/>
+          <path class="pipe heat" data-for="water" d="M200 240H235Q265 240 265 270V330Q265 360 295 360H330"/>
+          <path class="pipe elec" data-for="elec" d="M560 80H950"/>
+          <path class="pipe elec" data-for="elec h2" d="M560 80H610"/>
+          <path class="pipe elec" data-for="h2" d="M600 80Q630 80 630 110V185Q630 215 660 215H680"/>
+          <path class="pipe h2" data-for="h2" d="M890 215H950"/>
+          <path class="pipe water" data-for="water" d="M560 360H950"/>
+          <path class="flow" data-for="elec h2" d="M200 190H235Q265 190 265 160V110Q265 80 295 80H330"/>
+          <path class="flow" data-for="water" d="M200 240H235Q265 240 265 270V330Q265 360 295 360H330"/>
+          <path class="flow" data-for="elec" d="M560 80H950"/>
+          <path class="flow" data-for="h2" d="M560 80H600Q630 80 630 110V185Q630 215 660 215H680"/>
+          <path class="flow" data-for="h2" d="M890 215H950"/>
+          <path class="flow" data-for="water" d="M560 360H950"/>
+        </g>
+        <rect class="node" x="2" y="155" width="200" height="120" rx="8"/>
+        <rect class="node" data-for="elec h2" x="330" y="25" width="230" height="110" rx="8"/>
+        <rect class="node" data-for="water" x="330" y="305" width="230" height="110" rx="8"/>
+        <rect class="node" data-for="h2" x="680" y="165" width="210" height="100" rx="8"/>
+        <foreignObject x="2" y="155" width="200" height="120"><div data-tr="Jeotermal kaynak">Geothermal source</div></foreignObject>
+        <foreignObject data-for="elec h2" x="330" y="25" width="230" height="110"><div data-tr="Rankine çevrimi">Rankine cycle</div></foreignObject>
+        <foreignObject data-for="water" x="330" y="305" width="230" height="110"><div data-tr="Çok kademeli tuzdan arındırma">Multistage desalination</div></foreignObject>
+        <foreignObject data-for="h2" x="680" y="165" width="210" height="100"><div data-tr="PEM elektrolizör">PEM electrolyzer</div></foreignObject>
+        <foreignObject class="out" data-for="elec" x="972" y="55" width="158" height="50"><div data-tr="Elektrik">Electricity</div></foreignObject>
+        <foreignObject class="out" data-for="h2" x="972" y="190" width="158" height="50"><div data-tr="Hidrojen">Hydrogen</div></foreignObject>
+        <foreignObject class="out" data-for="water" x="972" y="335" width="158" height="50"><div data-tr="Tatlı su">Fresh water</div></foreignObject>
+      </svg>
+      <svg class="tall" viewBox="0 0 360 570">
+        <path class="pipe heat" data-for="elec h2" d="M110 80V150"/>
+        <path class="pipe heat" data-for="water" d="M275 80V150"/>
+        <path class="pipe elec" data-for="elec" d="M44 240V510"/>
+        <path class="pipe elec" data-for="h2" d="M130 240V320"/>
+        <path class="pipe h2" data-for="h2" d="M165 410V510"/>
+        <path class="pipe water" data-for="water" d="M300 240V510"/>
+        <path class="flow" data-for="elec h2" d="M110 80V150"/>
+        <path class="flow" data-for="water" d="M275 80V150"/>
+        <path class="flow" data-for="elec" d="M44 240V510"/>
+        <path class="flow" data-for="h2" d="M130 240V320"/>
+        <path class="flow" data-for="h2" d="M165 410V510"/>
+        <path class="flow" data-for="water" d="M300 240V510"/>
+        <rect class="node" x="60" y="2" width="240" height="78" rx="8"/>
+        <rect class="node" data-for="elec h2" x="2" y="150" width="166" height="90" rx="8"/>
+        <rect class="node" data-for="water" x="192" y="150" width="166" height="90" rx="8"/>
+        <rect class="node" data-for="h2" x="82" y="320" width="166" height="90" rx="8"/>
+        <foreignObject x="60" y="2" width="240" height="78"><div data-tr="Jeotermal kaynak">Geothermal source</div></foreignObject>
+        <foreignObject data-for="elec h2" x="2" y="150" width="166" height="90"><div data-tr="Rankine çevrimi">Rankine cycle</div></foreignObject>
+        <foreignObject data-for="water" x="192" y="150" width="166" height="90"><div data-tr="Çok kademeli tuzdan arındırma">Multistage desalination</div></foreignObject>
+        <foreignObject data-for="h2" x="82" y="320" width="166" height="90"><div data-tr="PEM elektrolizör">PEM electrolyzer</div></foreignObject>
+        <foreignObject class="out mid" data-for="elec" x="-6" y="520" width="100" height="44"><div data-tr="Elektrik">Electricity</div></foreignObject>
+        <foreignObject class="out mid" data-for="h2" x="109" y="520" width="112" height="44"><div data-tr="Hidrojen">Hydrogen</div></foreignObject>
+        <foreignObject class="out mid" data-for="water" x="244" y="520" width="112" height="44"><div data-tr="Tatlı su">Fresh water</div></foreignObject>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="band work">
+  <span class="run o"></span>
+  <div class="in">
+    <h2 data-tr="Diğer projeler">More projects</h2>
+    <article class="lead-project">
+      <figure><img src="uav.jpg" width="675" height="386" loading="lazy" alt="Unmanned aircraft with a second aircraft marked by a targeting frame" data-tr-alt="İnsansız hava aracı ve hedef çerçevesiyle işaretlenmiş ikinci bir uçak"></figure>
+      <div>
+        <h3 data-tr="ANAFARTA otonom savaşan İHA">ANAFARTA autonomous combat UAV</h3>
+        <p class="role" data-tr="İki yıl mekanik takım kaptanı">Mechanical team captain for two years</p>
+        <p data-tr="TEKNOFEST Savaşan İHA yarışması için geliştirildi. Görev dağılımını, tasarımı, prototiplemeyi ve testleri yönettim. Uçak gerçek zamanlı görüntü işleme ve hedef takibi kullanıyor.">Developed for the TEKNOFEST combat UAV competition. I managed task allocation, design, prototyping and testing. The aircraft uses real-time image processing and target tracking.</p>
+      </div>
+    </article>
+    <div class="pair">
+      <article>
+        <figure><img src="rudder.jpg" width="539" height="650" loading="lazy" alt="3D render of a twin-wheel, twin-rudder boat steering assembly" data-tr-alt="Çift dümenli tekne yönlendirme sisteminin 3B görseli"></figure>
+        <h3 data-tr="Tekneler için otonom dümen sistemi">Autonomous rudder steering for boats</h3>
+        <p data-tr="Dengeyi artırmak ve rotayı daha hassas tutmak için gömülü geri bildirim ve kontrol algoritmaları kullanan bir dümen kontrol sistemi.">A rudder control system that uses embedded feedback and control algorithms to improve stability and hold a more precise route.</p>
+      </article>
+      <article>
+        <svg class="mini scheme-mini" viewBox="0 0 640 470" role="img" aria-label="Solar and wind power feed the campus, and the surplus is stored as hydrogen">
+          <g fill="none" stroke-width="16" stroke-linejoin="round">
+            <path stroke="#f5923a" d="M190 105H400"/>
+            <path stroke="#f5923a" d="M190 235H215Q245 235 245 205V135Q245 105 275 105"/>
+            <path stroke="#f5923a" d="M300 105Q330 105 330 135V320"/>
+            <path stroke="#fff" d="M430 365H480Q510 365 510 335V170"/>
+          </g>
+          <g fill="#1d3757" stroke="#e8f0f2" stroke-width="2.500">
+            <rect x="40" y="60" width="150" height="90" rx="8"/><rect x="40" y="190" width="150" height="90" rx="8"/>
+            <rect x="400" y="40" width="200" height="130" rx="8"/><rect x="230" y="320" width="200" height="100" rx="8"/>
+          </g>
+          <g class="scheme">
+            <foreignObject x="40" y="60" width="150" height="90"><div data-tr="Güneş">Solar</div></foreignObject>
+            <foreignObject x="40" y="190" width="150" height="90"><div data-tr="Rüzgâr">Wind</div></foreignObject>
+            <foreignObject x="400" y="40" width="200" height="130"><div data-tr="Kampüs">Campus</div></foreignObject>
+            <foreignObject x="230" y="320" width="200" height="100"><div data-tr="Hidrojen depolama">Hydrogen storage</div></foreignObject>
+          </g>
+        </svg>
+        <h3 data-tr="Hidrojen depolamalı yenilenebilir enerji">Renewable energy with hydrogen storage</h3>
+        <p data-tr="Üniversite kampüsleri için, fazla enerjiyi hidrojen olarak depolayan bir güneş ve rüzgâr sistemi. Çalışma talep modellemesini, yatırım geri dönüşünü (ROI) ve seviyelendirilmiş enerji maliyetini (LCOE) kapsıyor.">A solar and wind system for university campuses that stores surplus energy as hydrogen. The study covers demand modelling, ROI and levelised cost of energy.</p>
       </article>
     </div>
   </div>
 </section>
 
-<section id="projects">
-  <div class="wrap">
-    <span class="run to-skills"></span>
-    <div class="content">
-      <h2 data-tr="Projeler">Projects</h2>
-      <div class="projects">
-        <div class="col">
-          <article class="project">
-            <img src="geothermal.jpg" width="628" height="411" loading="lazy" alt="Illustration of a geothermal power plant with supply and return pipes running underground" data-tr-alt="Yer altına inen boruları gösteren jeotermal santral çizimi">
-            <h3 data-tr="Çoklu üretimli jeotermal santral">Multigeneration geothermal power plant</h3>
-            <p data-tr="Bitirme projem. Rankine çevrimi, PEM elektrolizör ve çok kademeli tuzdan arındırma birleştirilerek tek bir jeotermal kaynaktan elektrik, hidrojen ve tatlı su üretiliyor. Teknik modellemenin yanında NPV ve tekno-ekonomik fizibilite hesaplarını da kapsıyor.">Senior design project. One geothermal source produces electricity, hydrogen and fresh water by combining a Rankine cycle, a PEM electrolyzer and multistage desalination. Covers the technical model as well as NPV and techno-economic feasibility.</p>
-          </article>
-          <article class="project">
-            <img src="hydrogen.jpg" width="1159" height="647" loading="lazy" alt="Hydrogen storage tanks with wind turbines behind them" data-tr-alt="Arkasında rüzgâr türbinleri olan hidrojen depolama tankları">
-            <h3 data-tr="Hidrojen depolamalı yenilenebilir enerji">Renewable energy with hydrogen storage</h3>
-            <p data-tr="Üniversite kampüsleri için, fazla enerjiyi hidrojen olarak depolayan bir güneş ve rüzgâr sistemi. Çalışma talep modellemesini, yatırım geri dönüşünü (ROI) ve seviyelendirilmiş enerji maliyetini (LCOE) kapsıyor.">A solar and wind system for university campuses that stores surplus energy as hydrogen. The study covers demand modelling, ROI and levelised cost of energy.</p>
-          </article>
-        </div>
-        <div class="col">
-          <article class="project">
-            <img src="uav.jpg" width="675" height="386" loading="lazy" alt="Red and white unmanned aircraft with a second aircraft marked by a targeting frame" data-tr-alt="Kırmızı beyaz insansız hava aracı ve hedef çerçevesiyle işaretlenmiş ikinci bir uçak">
-            <h3 data-tr="ANAFARTA otonom savaşan İHA">ANAFARTA autonomous combat UAV</h3>
-            <p data-tr="TEKNOFEST Savaşan İHA yarışması için geliştirildi. İki yıl mekanik takım kaptanlığı yaptım; görev dağılımını, tasarımı, prototiplemeyi ve testleri yönettim. Uçak gerçek zamanlı görüntü işleme ve hedef takibi kullanıyor.">Developed for the TEKNOFEST combat UAV competition. I was mechanical team captain for two years, managing task allocation, design, prototyping and testing. The aircraft uses real-time image processing and target tracking.</p>
-          </article>
-          <article class="project">
-            <img src="rudder.jpg" width="539" height="650" loading="lazy" alt="3D render of a twin-wheel, twin-rudder boat steering assembly" data-tr-alt="Çift dümenli tekne yönlendirme sisteminin 3B görseli">
-            <h3 data-tr="Tekneler için otonom dümen sistemi">Autonomous rudder steering for boats</h3>
-            <p data-tr="Dengeyi artırmak ve rotayı daha hassas tutmak için gömülü geri bildirim ve kontrol algoritmaları kullanan bir dümen kontrol sistemi.">A rudder control system that uses embedded feedback and control algorithms to improve stability and hold a more precise route.</p>
-          </article>
-        </div>
+<section class="band" id="skills">
+  <span class="run o"></span>
+  <div class="in facts">
+    <div>
+      <h2 data-tr="Yetenekler">Skills</h2>
+      <dl>
+        <div><dt data-tr="Tasarım">Design</dt><dd>Fusion 360, AutoCAD, SolidWorks</dd></div>
+        <div><dt data-tr="Analiz ve kod">Analysis and code</dt><dd>MATLAB, Python, EES, VS Code</dd></div>
+        <div><dt data-tr="Üretim ve ofis sistemleri">Plant and office systems</dt><dd>SAP GUI/PM, SAP Fiori, Power BI, Microsoft Office</dd></div>
+        <div><dt data-tr="Diller">Languages</dt><dd data-tr="Türkçe (ana dil), İngilizce (ileri düzey, C1), Almanca (başlangıç)">Turkish (native), English (advanced, C1), German (elementary)</dd></div>
+        <div><dt data-tr="İş dışında">Outside work</dt><dd data-tr="Basketbol, futbol, koşu, İHA’lar ve 3B modelleme">Basketball, football, running, UAVs and 3D modelling</dd></div>
+      </dl>
+    </div>
+    <div>
+      <h2 data-tr="Eğitim">Education</h2>
+      <div class="school">
+        <h3 data-tr="Makine Mühendisliği, Lisans">BSc Mechanical Engineering</h3>
+        <p data-tr="Yaşar Üniversitesi, İzmir">Yaşar University, İzmir</p>
+        <p data-tr="Eylül 2021 – Şubat 2026">Sep 2021 – Feb 2026</p>
+      </div>
+      <div class="school">
+        <h3 data-tr="TBF Akademi (Türkiye Basketbol Federasyonu)">TBF Academy (Turkish Basketball Federation)</h3>
+        <p data-tr="1. Kademe (C Kategorisi) Yönetici Eğitimi, 2026">Level 1 (Category C) Manager Training, 2026</p>
+        <p data-tr="Basketbol Yönetici Gelişim Semineri, Ekim 2026">Basketball Manager Development Seminar, Oct 2026</p>
+      </div>
+      <div class="school">
+        <h3 data-tr="Lise">High school</h3>
+        <p>İzmir Özel Türk Koleji</p>
+        <p data-tr="Eylül 2017 – Haziran 2021">Sep 2017 – Jun 2021</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="skills">
-  <div class="wrap">
-    <div class="content split">
-      <div>
-        <h2 data-tr="Yetenekler">Skills</h2>
-        <dl class="skills">
-          <div><dt data-tr="Tasarım">Design</dt><dd>Fusion 360, AutoCAD, SolidWorks</dd></div>
-          <div><dt data-tr="Analiz ve kod">Analysis and code</dt><dd>MATLAB, Python, EES, VS Code</dd></div>
-          <div><dt data-tr="Üretim ve ofis sistemleri">Plant and office systems</dt><dd>SAP GUI/PM, SAP Fiori, Power BI, Microsoft Office</dd></div>
-          <div><dt data-tr="Diller">Languages</dt><dd data-tr="Türkçe (ana dil), İngilizce (ileri düzey, C1), Almanca (başlangıç)">Turkish (native), English (advanced, C1), German (elementary)</dd></div>
-        </dl>
-      </div>
-      <div>
-        <h2 data-tr="Eğitim">Education</h2>
-        <div class="school">
-          <h3 data-tr="Makine Mühendisliği, Lisans">BSc Mechanical Engineering</h3>
-          <p data-tr="Yaşar Üniversitesi, İzmir">Yaşar University, İzmir</p>
-          <p data-tr="Eylül 2021 – Şubat 2026">Sep 2021 – Feb 2026</p>
-        </div>
-        <div class="school">
-          <h3 data-tr="Lise">High school</h3>
-          <p>İzmir Özel Türk Koleji</p>
-          <p data-tr="Eylül 2017 – Haziran 2021">Sep 2017 – Jun 2021</p>
-        </div>
-        <div class="school">
-          <h3 data-tr="TBF Akademi (Türkiye Basketbol Federasyonu)">TBF Academy (Turkish Basketball Federation)</h3>
-          <p data-tr="1. Kademe (C Kategorisi) Yönetici Eğitimi, 2026">Level 1 (Category C) Manager Training, 2026</p>
-          <p data-tr="Basketbol Yönetici Gelişim Semineri, Ekim 2026">Basketball Manager Development Seminar, Oct 2026</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="contact">
-  <div class="wrap">
-    <h2 data-tr="İletişim">Contact</h2>
-    <p data-tr="Bana e-postayla yazabilir veya LinkedIn’den ulaşabilirsin.">Write to me by email or find me on LinkedIn.</p>
-    <a class="mail" href="mailto:cangirgin@gmail.com">cangirgin@gmail.com</a>
-    <div class="links">
-      <a href="https://www.linkedin.com/in/can-girgin-01a2b61b1/">LinkedIn</a>
-      <a href="https://github.com/Cangirgin77">GitHub</a>
-    </div>
+<section class="band contact" id="contact">
+  <h2 data-tr="İletişim">Contact</h2>
+  <a class="mail" href="mailto:cangirgin@gmail.com">cangirgin@gmail.com</a>
+  <div class="links">
+    <button class="button main" type="button" id="copy" data-tr="E-postayı kopyala">Copy email</button>
+    <a class="button" href="https://www.linkedin.com/in/can-girgin-01a2b61b1/">LinkedIn</a>
+    <a class="button" href="https://github.com/Cangirgin77">GitHub</a>
+    <a class="button" href="Can_Girgin_CV_EN.pdf" data-tr-href="Can_Girgin_CV.pdf" data-tr="CV’mi indir (PDF)" download>Download CV (PDF)</a>
   </div>
 </section>
 </main>
 
 <script>
-/* Language switch: the English text is in the page, the Turkish text is in each data-tr attribute. */
 (function () {
-  var items = document.querySelectorAll('[data-tr]'), alts = document.querySelectorAll('[data-tr-alt]'),
-      links = document.querySelectorAll('[data-tr-href]'), buttons = document.querySelectorAll('.lang button'),
-      titles = { en: document.title, tr: 'Can Girgin | Makine Mühendisi' };
+  var $ = function (s) { return Array.prototype.slice.call(document.querySelectorAll(s)); };
+
+  /* Language switch: the English text is in the page, the Turkish text is in each data-tr attribute. */
+  var items = $('[data-tr]'), alts = $('[data-tr-alt]'), links = $('[data-tr-href]'), buttons = $('.lang button'),
+      titles = { en: document.title, tr: 'Can Girgin | Makine Mühendisi' }, lang = 'en';
   items.forEach(function (e) { e.dataset.en = e.textContent; });
   alts.forEach(function (e) { e.dataset.enAlt = e.alt; });
   links.forEach(function (e) { e.dataset.enHref = e.getAttribute('href'); });
-  function show(lang) {
-    var tr = lang === 'tr';
+  function show(l) {
+    var tr = l === 'tr';
+    lang = l;
     items.forEach(function (e) { e.textContent = tr ? e.dataset.tr : e.dataset.en; });
     alts.forEach(function (e) { e.alt = tr ? e.dataset.trAlt : e.dataset.enAlt; });
     links.forEach(function (e) { e.setAttribute('href', tr ? e.dataset.trHref : e.dataset.enHref); });
-    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
-    document.documentElement.lang = lang;
-    document.title = titles[lang];
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === l)); });
+    document.documentElement.lang = l;
+    document.title = titles[l];
+    fill();
   }
   buttons.forEach(function (b) {
     b.addEventListener('click', function () {
@@ -338,9 +493,48 @@ h1 { font-size: clamp(3.25rem, 1.2rem + 8vw, 7rem); line-height: .9; }
       try { localStorage.setItem('lang', b.dataset.lang); } catch (err) {}
     });
   });
+
+  /* Plant diagram: follow one product through the plant. */
+  var scheme = document.querySelector('.scheme[data-show]'), picks = $('[data-pick]'), texts = $('[data-text]');
+  picks.forEach(function (b) {
+    b.addEventListener('click', function () {
+      scheme.dataset.show = b.dataset.pick;
+      picks.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      texts.forEach(function (t) { t.hidden = t.dataset.text !== b.dataset.pick; });
+    });
+  });
+
+  /* The pipes on the right fill up as you scroll, and the menu marks the section you are in. */
+  var runs = $('.run'), menu = $('nav a'), still = matchMedia('(prefers-reduced-motion: reduce)').matches, waiting = false;
+  function fill() {
+    waiting = false;
+    var line = innerHeight * .72, now = null;
+    if (!still) runs.forEach(function (r) {
+      var b = r.getBoundingClientRect();
+      r.style.setProperty('--fill', Math.max(0, Math.min(1, (line - b.top) / b.height)).toFixed(4));
+    });
+    menu.forEach(function (a) { if (document.querySelector(a.getAttribute('href')).getBoundingClientRect().top < innerHeight * .4) now = a; });
+    if (innerHeight + scrollY > document.documentElement.scrollHeight - 4) now = menu[menu.length - 1];
+    menu.forEach(function (a) { if (a === now) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+  }
+  function queue() { if (!waiting) { waiting = true; requestAnimationFrame(fill); } }
+  addEventListener('scroll', queue, { passive: true });
+  addEventListener('resize', queue);
+
+  /* Copy the email address. */
+  var copy = document.getElementById('copy');
+  copy.addEventListener('click', function () {
+    var done = function (ok) {
+      copy.textContent = ok ? (lang === 'tr' ? 'Kopyalandı' : 'Copied') : 'cangirgin@gmail.com';
+      setTimeout(function () { copy.textContent = lang === 'tr' ? copy.dataset.tr : copy.dataset.en; }, 2500);
+    };
+    if (navigator.clipboard) navigator.clipboard.writeText('cangirgin@gmail.com').then(function () { done(true); }, function () { done(false); });
+    else done(false);
+  });
+
   var start = new URLSearchParams(location.search).get('lang');
   if (!start) { try { start = localStorage.getItem('lang'); } catch (err) {} }
-  if (start === 'tr') show('tr');
+  if (start === 'tr') show('tr'); else fill();
 })();
 </script>
 </body>
