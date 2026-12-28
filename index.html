@@ -87,12 +87,9 @@ h1 { display: contents; }
 .bend.n { right: calc(var(--edge) + 40px); height: 174px; border-top-right-radius: 82px; color: var(--navy); animation-delay: .12s; }
 .bend.p { right: calc(var(--edge) + 80px); height: 134px; border-top-right-radius: 42px; color: var(--pale); animation-delay: .24s; }
 @keyframes fill { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0); } }
-.run { position: absolute; top: 0; bottom: 0; width: var(--pipe); }
+.run { position: absolute; top: 0; bottom: -1px; z-index: 1; width: var(--pipe); background: currentColor; }
 .run.o { right: var(--edge); color: var(--orange); }
 .run.n { right: calc(var(--edge) + 40px); color: var(--navy); }
-.run::before, .run::after { content: ""; position: absolute; inset: 0; background: currentColor; }
-.run::before { opacity: .2; }
-.run::after { transform: scaleY(var(--fill, 1)); transform-origin: top; }
 
 /* ---------- Sections ---------- */
 .band { position: relative; padding: 7.5rem var(--edge); }
@@ -485,7 +482,7 @@ h1 { display: contents; }
     buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === l)); });
     document.documentElement.lang = l;
     document.title = titles[l];
-    fill();
+    mark();
   }
   buttons.forEach(function (b) {
     b.addEventListener('click', function () {
@@ -504,20 +501,16 @@ h1 { display: contents; }
     });
   });
 
-  /* The pipes on the right fill up as you scroll, and the menu marks the section you are in. */
-  var runs = $('.run'), menu = $('nav a'), still = matchMedia('(prefers-reduced-motion: reduce)').matches, waiting = false;
-  function fill() {
+  /* The menu marks the section you are in. */
+  var menu = $('nav a'), waiting = false;
+  function mark() {
     waiting = false;
-    var line = innerHeight * .72, now = null;
-    if (!still) runs.forEach(function (r) {
-      var b = r.getBoundingClientRect();
-      r.style.setProperty('--fill', Math.max(0, Math.min(1, (line - b.top) / b.height)).toFixed(4));
-    });
+    var now = null;
     menu.forEach(function (a) { if (document.querySelector(a.getAttribute('href')).getBoundingClientRect().top < innerHeight * .4) now = a; });
     if (innerHeight + scrollY > document.documentElement.scrollHeight - 4) now = menu[menu.length - 1];
     menu.forEach(function (a) { if (a === now) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
   }
-  function queue() { if (!waiting) { waiting = true; requestAnimationFrame(fill); } }
+  function queue() { if (!waiting) { waiting = true; requestAnimationFrame(mark); } }
   addEventListener('scroll', queue, { passive: true });
   addEventListener('resize', queue);
 
@@ -534,7 +527,7 @@ h1 { display: contents; }
 
   var start = new URLSearchParams(location.search).get('lang');
   if (!start) { try { start = localStorage.getItem('lang'); } catch (err) {} }
-  if (start === 'tr') show('tr'); else fill();
+  if (start === 'tr') show('tr'); else mark();
 })();
 </script>
 </body>
