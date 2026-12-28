@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Can Girgin | Mechanical Engineer</title>
+<meta name="description" content="Can Girgin is a mechanical engineer from İzmir with experience in mechanical maintenance, production and energy systems design.">
+<meta property="og:title" content="Can Girgin | Mechanical Engineer">
+<meta property="og:description" content="Experience, projects and contact details.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2312263f'/%3E%3Cpath d='M7 0v32' stroke='%232bb3ab' stroke-width='5'/%3E%3Cpath d='M16 0v32' stroke='%23f5923a' stroke-width='5'/%3E%3Cpath d='M25 0v32' stroke='%23e8f0f2' stroke-width='5'/%3E%3C/svg%3E">
+<style>
+/* ---------- Colours: change these to recolour the whole site ---------- */
+:root {
+  --navy: #12263f;
+  --turquoise: #2bb3ab;
+  --orange: #f5923a;
+  --pale: #e8f0f2;
+  --pipe: 22px;
+}
+
+@font-face {
+  font-family: Archivo; src: url(archivo-latin.woff2) format("woff2");
+  font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+}
+@font-face {
+  font-family: Archivo; src: url(archivo-latin-ext.woff2) format("woff2");
+  font-weight: 100 900; font-stretch: 62% 125%; font-display: swap;
+  unicode-range: U+0100-02BA, U+1E00-1E9F, U+20A0-20C0;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--navy); color: var(--navy);
+  font: 400 1.0625rem/1.6 Archivo, "Segoe UI", Arial, sans-serif;
+}
+h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+h1, h2 { font-stretch: 122%; font-weight: 800; letter-spacing: -.02em; line-height: 1; }
+h2 { font-size: clamp(2rem, 1.3rem + 2.8vw, 3.5rem); margin-bottom: 3rem; }
+h3 { font-size: 1.375rem; font-weight: 700; line-height: 1.25; }
+a { color: inherit; text-underline-offset: .2em; }
+img { display: block; width: 100%; height: auto; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+.wrap { position: relative; width: min(1160px, 100% - 3rem); margin-inline: auto; }
+section > .wrap { padding-block: 6rem; }
+section .content { margin-right: 170px; }
+
+/* ---------- Top of the page ---------- */
+.hero { color: var(--pale); }
+nav { display: flex; flex-wrap: wrap; gap: .5rem 2rem; padding-top: 1.75rem; }
+nav a { text-decoration: none; font-weight: 600; padding-block: .35rem; }
+nav a:hover { text-decoration: underline; }
+.hero-grid { display: grid; grid-template-columns: 1fr 460px; gap: 3rem; padding-top: 3.5rem; }
+.intro { padding-top: 2.5rem; }
+h1 { font-size: clamp(3.25rem, 1.2rem + 8vw, 7rem); line-height: .9; }
+.lead { font-size: 1.375rem; line-height: 1.45; max-width: 27em; margin-top: 2rem; }
+.now { margin-top: 1rem; max-width: 34em; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2.25rem; }
+.button {
+  padding: .8rem 1.35rem; border: 2px solid var(--pale); border-radius: 6px;
+  font-weight: 700; text-decoration: none;
+}
+.button.main { background: var(--pale); color: var(--navy); }
+.button:hover { background: var(--turquoise); border-color: var(--turquoise); color: var(--navy); }
+.photo { width: 300px; border: 10px solid var(--pale); border-radius: 26px; overflow: hidden; }
+.pipes { display: block; width: 460px; height: 190px; }
+.pipes path { fill: none; stroke-width: 22; stroke-dasharray: 1; animation: fill 1.4s ease-out both; }
+@keyframes fill { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
+/* ---------- Pipes that run on to the section they feed ---------- */
+.run { position: absolute; top: 0; bottom: 0; width: var(--pipe); }
+.run.to-projects { right: 49px; background: var(--orange); }
+.run.to-skills { right: 9px; background: var(--pale); }
+
+/* ---------- Experience ---------- */
+#experience { background: var(--turquoise); }
+.job { display: grid; grid-template-columns: 170px 1fr; gap: 0 2rem; padding-block: 2rem; border-top: 2px solid var(--navy); }
+.job:last-child { padding-bottom: 0; }
+.when { font-weight: 600; }
+.place { font-weight: 600; margin-bottom: .75rem; }
+.job p, .job li { max-width: 62ch; }
+.job ul { padding-left: 1.1em; }
+.job li + li { margin-top: .35rem; }
+
+/* ---------- Projects ---------- */
+#projects { background: var(--orange); }
+.projects { display: grid; grid-template-columns: 1.25fr 1fr; gap: 3.5rem 2.5rem; align-items: start; }
+.col { display: grid; gap: 3.5rem; }
+.project img { border-radius: 6px; margin-bottom: 1.25rem; }
+.project p { margin-top: .5rem; max-width: 55ch; }
+
+/* ---------- Skills and education ---------- */
+#skills { background: var(--pale); }
+#skills .content { margin-right: 0; }
+.split { display: grid; grid-template-columns: 1.3fr 1fr; gap: 3rem 5rem; }
+#skills h2 { margin-bottom: 2rem; }
+.skills > div { padding-block: 1.1rem; border-top: 2px solid var(--navy); }
+.skills dt { font-weight: 700; }
+.school { padding-block: 1.1rem; border-top: 2px solid var(--navy); }
+
+/* ---------- Contact ---------- */
+#contact { color: var(--pale); }
+#contact h2 { margin-bottom: 1.5rem; }
+.mail { display: inline-block; font-size: clamp(1.35rem, .8rem + 2.6vw, 2.5rem); font-weight: 700; margin-block: 1.25rem 1.5rem; color: var(--turquoise); }
+.links { display: flex; flex-wrap: wrap; gap: .5rem 2rem; font-weight: 600; }
+
+@media (max-width: 1080px) {
+  .hero-grid { grid-template-columns: 1fr 300px; gap: 2rem; }
+  .pipes { width: 300px; }
+  .pipes .bend, .run { display: none; }
+  .pipes .drop { display: inline; }
+  section .content { margin-right: 0; }
+}
+@media (min-width: 1081px) { .pipes .drop { display: none; } }
+@media (max-width: 760px) {
+  .wrap { width: calc(100% - 2.5rem); }
+  section > .wrap { padding-block: 4rem; }
+  h2 { margin-bottom: 2rem; }
+  .hero-grid, .projects, .split { grid-template-columns: 1fr; }
+  .hero-grid { padding-top: 1.5rem; }
+  .intro { padding-top: 1rem; }
+  .lead { font-size: 1.2rem; margin-top: 1.5rem; }
+  .photo { width: 240px; }
+  .pipes { height: 90px; }
+  nav { gap: .25rem 1.25rem; }
+  .job { grid-template-columns: 1fr; gap: .35rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .pipes path { animation: none; }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hero-grid">
+      <div class="intro">
+        <h1>Can Girgin</h1>
+        <p class="lead">Mechanical engineer from İzmir. I spent a year keeping the filling lines running at Türk Tuborg. My projects cover energy and autonomous systems.</p>
+        <p class="now">I currently manage the sports club at TED İzmir Koleji.</p>
+        <div class="actions">
+          <a class="button main" href="Can_Girgin_CV.pdf" download>Download CV (PDF, in Turkish)</a>
+          <a class="button" href="#contact">Contact me</a>
+        </div>
+      </div>
+      <div>
+        <img class="photo" src="photo.jpg" width="678" height="848" alt="Portrait of Can Girgin">
+        <svg class="pipes" viewBox="0 0 460 190" preserveAspectRatio="xMinYMin slice" aria-hidden="true">
+          <g class="bend">
+            <path pathLength="1" stroke="#2bb3ab" d="M110 0V90Q110 130 150 130H320Q360 130 360 170V190"/>
+            <path pathLength="1" stroke="#f5923a" d="M150 0V50Q150 90 190 90H360Q400 90 400 130V190"/>
+            <path pathLength="1" stroke="#e8f0f2" d="M190 0V20Q190 50 220 50H400Q440 50 440 90V190"/>
+          </g>
+          <g class="drop">
+            <path pathLength="1" stroke="#2bb3ab" d="M80 0V190"/>
+            <path pathLength="1" stroke="#f5923a" d="M120 0V190"/>
+            <path pathLength="1" stroke="#e8f0f2" d="M160 0V190"/>
+          </g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="experience">
+  <div class="wrap">
+    <span class="run to-projects"></span><span class="run to-skills"></span>
+    <div class="content">
+      <h2>Experience</h2>
+
+      <article class="job">
+        <p class="when">Nov 2026 – present</p>
+        <div>
+          <h3>Sports Club Manager</h3>
+          <p class="place">TED İzmir Koleji, İzmir</p>
+          <p>I run administration and operations for the club's youth teams. That covers athlete licensing and registration, match day organisation, and daily coordination between coaches, athletes and parents.</p>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="when">Nov 2025 – Oct 2026</p>
+        <div>
+          <h3>Mechanical Maintenance Engineering, Project Team Member</h3>
+          <p class="place">Türk Tuborg, Bornova, İzmir</p>
+          <ul>
+            <li>Carried out root cause analysis of mechanical failures on the filling lines and contributed to improvements that kept them running.</li>
+            <li>Took part hands-on in replacing and maintaining critical equipment.</li>
+            <li>Tracked spare parts and delivery notes in SAP GUI and planned periodic maintenance.</li>
+            <li>Followed line status and live fault data in Power BI to analyse maintenance performance.</li>
+            <li>Wrote technical reports in Turkish and English.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="when">Aug 2025</p>
+        <div>
+          <h3>Mechanical Maintenance Engineering Intern</h3>
+          <p class="place">Türk Tuborg, İzmir</p>
+          <p>A 20-day voluntary internship in the mechanical maintenance department.</p>
+        </div>
+      </article>
+
+      <article class="job">
+        <p class="when">Aug – Sep 2024</p>
+        <div>
+          <h3>Production Engineering Intern</h3>
+          <p class="place">Maxion Wheels, Manisa</p>
+          <p>Worked in wheel manufacturing, with hands-on time on CNC machines, quality control and SAP-based inventory tracking. Learned lean manufacturing on the shop floor.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <span class="run to-skills"></span>
+    <div class="content">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="col">
+          <article class="project">
+            <img src="geothermal.jpg" width="628" height="411" loading="lazy" alt="Illustration of a geothermal power plant with supply and return pipes running underground">
+            <h3>Multigeneration geothermal power plant</h3>
+            <p>Senior design project. One geothermal source produces electricity, hydrogen and fresh water by combining a Rankine cycle, a PEM electrolyzer and multistage desalination.</p>
+          </article>
+          <article class="project">
+            <img src="hydrogen.jpg" width="1159" height="647" loading="lazy" alt="Hydrogen storage tanks with wind turbines behind them">
+            <h3>Renewable energy with hydrogen storage</h3>
+            <p>A solar and wind system for university campuses that stores surplus energy as hydrogen. The study covers demand modelling, ROI and levelised cost of energy.</p>
+          </article>
+        </div>
+        <div class="col">
+          <article class="project">
+            <img src="uav.jpg" width="675" height="386" loading="lazy" alt="Red and white unmanned aircraft with a second aircraft marked by a targeting frame">
+            <h3>ANAFARTA autonomous combat UAV</h3>
+            <p>Developed for the TÜBİTAK 2025 competition, with real-time image processing, target tracking and aerodynamic optimisation.</p>
+          </article>
+          <article class="project">
+            <img src="rudder.jpg" width="539" height="650" loading="lazy" alt="3D render of a twin-wheel, twin-rudder boat steering assembly">
+            <h3>Autonomous rudder steering for boats</h3>
+            <p>A rudder control system that uses embedded feedback and control algorithms to improve stability and hold a more precise route.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="content split">
+      <div>
+        <h2>Skills</h2>
+        <dl class="skills">
+          <div><dt>Design</dt><dd>Fusion 360, AutoCAD, SolidWorks</dd></div>
+          <div><dt>Analysis and code</dt><dd>MATLAB, Python, EES, VS Code</dd></div>
+          <div><dt>Plant and office systems</dt><dd>SAP GUI, SAP Fiori, Power BI, Microsoft Office</dd></div>
+          <div><dt>Languages</dt><dd>Turkish (native), English (full professional), German (elementary)</dd></div>
+        </dl>
+      </div>
+      <div>
+        <h2>Education</h2>
+        <div class="school">
+          <h3>BSc Mechanical Engineering</h3>
+          <p>Yaşar University, İzmir</p>
+          <p>Sep 2021 – Feb 2026</p>
+        </div>
+        <div class="school">
+          <h3>High school</h3>
+          <p>İzmir Özel Türk Koleji</p>
+          <p>Sep 2017 – Jun 2021</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Write to me by email or find me on LinkedIn.</p>
+    <a class="mail" href="mailto:cangirgin@gmail.com">cangirgin@gmail.com</a>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/can-girgin-01a2b61b1/">LinkedIn</a>
+      <a href="https://github.com/Cangirgin77">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+</body>
+</html>
